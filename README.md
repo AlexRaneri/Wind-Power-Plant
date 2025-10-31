@@ -1,0 +1,1 @@
+For the module "Wind, Hydro and Geothermal Power Generation" I completed a report analysing wind farm profitability, with subsequent presentation. Annual energy producibility of turbines is calculated from Weibull distributions, for Vestas V136 wind turbines. Economic analysis is performed considering cash flow for each year of the plant lifetime.
